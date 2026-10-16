@@ -10,6 +10,7 @@ your own machine. There is no account, no server and no tracking.
 ## Start here
 
 - **[[Getting started]]**: install it and bring in your first statement
+- **[[Moving or losing a device]]**: restore on a new computer, or what to do if one is stolen
 - **[[Roadmap]]**: what is coming, including phones and the cloud
 - **[[FAQ]]**: the questions people ask first
 - **[[Privacy in plain words]]**: what it does with your data, and what it does not do

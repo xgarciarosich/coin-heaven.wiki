@@ -1,7 +1,8 @@
 **Coin Heaven**
 
-- [[Home]]
+- [[Wiki]]
 - [[Getting started]]
+- [[Moving or losing a device]]
 - [[Roadmap]]
 - [[FAQ]]
 - [[Privacy in plain words]]
