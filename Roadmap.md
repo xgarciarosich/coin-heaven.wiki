@@ -23,6 +23,9 @@ stays yours, encrypted, and nothing is sent anywhere unless you choose it.
   afford it, signed so the warnings go away.
 - **Auto-lock** after a period of inactivity.
 - **A stronger passphrase check** (it only checks length today).
+- **Change your passphrase later, and replace your key.** Today the passphrase and
+  recovery words are chosen at first launch only; a way to rotate them, and a
+  "Restore from a backup" button instead of copying files, are planned.
 - **More countries and languages.** This is the easiest way to help; see
   [[Add your country]].
 - **An independent review** of the encryption and key handling.
